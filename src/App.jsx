@@ -16,6 +16,7 @@ function App() {
 					</Link>
 				</Col>
 				<Col xs={4}>
+					{/* CartIndicator e Cart non si passano nulla, leggono entrambi dallo store */}
 					<CartIndicator />
 				</Col>
 			</Row>
